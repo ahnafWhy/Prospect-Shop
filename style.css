@@ -4,26 +4,67 @@
     box-sizing: border-box;
 }
 
+body {
+    font-family: "Lato", sans-serif;
+}
+
 .header {
-    background-image:url(images/header_bg.png);
+    background-image: url(images/header_bg.png);
 }
 
 .phone-no {
     font-size: 25px;
-    font-weight: 500;
+    font-weight: 400;
 }
 
 .phone-no strong {
-    font-weight: 800;
+    font-weight: 700;
 }
 
-.navbar-nav .nav-link{
-    color:white;
-    font-weight: 700;
+.navbar-nav .nav-link {
+    color: white;
+    font-weight: 400;
     padding-left: 1rem !important;
     padding-right: 0rem !important;
 }
 
-.navbar-nav .nav-link:hover{
-    color:darkslategray;
+.navbar-nav .nav-link:hover {
+    color: darkslategray;
+}
+
+.hero {
+    background: url(images/body_bg.jpg) center top no-repeat;
+    background-size: cover;
+}
+
+.hero-content {
+    padding-top: 100px;
+}
+
+.download-form {
+    background: url("images/container_bg.png") no-repeat;
+    background-size: 100% 100%;
+    min-height: 850px;
+    padding: 40px;
+
+}
+
+.form-header h3 {
+    font-size: 30px;
+    font-weight: 700;
+    color: white;
+}
+
+.form-header p {
+    font-size: 20px;
+    font-weight: 300;
+    color: white;
+    width: 350px;
+    margin: 10px auto 0;
+
+}
+
+.form-body {
+    width: 350px;
+    margin: 30px auto 0;
 }
