@@ -15,23 +15,43 @@
 <body>
     <header class="header py-4">
         <div class="container">
-            <div class="row">
-                <div class="col-9 col-lg-3">
+            <div class="row align-items-center">
+                <div class="col-10 col-lg-3">
                     <a href="#"><img src="images/logo.png" alt="The Prospect Shop" class="logo-img"></a>
                 </div>
-                <div class="col-3 col-lg-9">
-                    <div class="d-none d-lg-flex justify-content-end">
-                        <span class="phone-no">call<strong class="ms-3">02 9281 0299</strong></span>
+                <div class="col-2 col-lg-9 text-end">
+                    <input type="checkbox" id="nav-toggle" class="nav-toggle d-none">
+                    <label for="nav-toggle" class="hamburger d-lg-none">
+                        <img src="images/menu_icon.png" alt="Menu" class="img-fluid">
+                    </label>
+                    <div class="d-none d-lg-block">
+                        <div class="d-flex justify-content-end">
+                            <span class="phone-no text-white">call<strong class="ms-3">02 9281 0299</strong></span>
+                        </div>
+                        <nav class="navbar navbar-expand-lg p-0">
+                            <ul class="navbar-nav ms-auto">
+                                <li class="nav-item"><a class="nav-link" href="#">Homepage</a></li>
+                                <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+                                <li class="nav-item"><a class="nav-link" href="#">Our Lists</a></li>
+                                <li class="nav-item"><a class="nav-link" href="#">FAQ</a></li>
+                                <li class="nav-item"><a class="nav-link" href="#">Contact Us</a></li>
+                            </ul>
+                        </nav>
                     </div>
-                    <nav class="navbar navbar-expand-lg p-0 d-none d-lg-flex">
-                        <ul class="navbar-nav ms-auto">
-                            <li class="nav-item"><a class="nav-link" href="#">Homepage</a></li>
-                            <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
-                            <li class="nav-item"><a class="nav-link" href="#">Our Lists</a></li>
-                            <li class="nav-item"><a class="nav-link" href="#">FAQ</a></li>
-                            <li class="nav-item"><a class="nav-link" href="#">Contact Us</a></li>
-                        </ul>
-                    </nav>
+                    <div class="mobile-dropdown d-lg-none">
+                        <div class="phone-box py-2 text-center border-bottom border-secondary mb-2">
+                            <span class="phone-no text-white fs-6">call<strong class="ms-2">02 9281 0299</strong></span>
+                        </div>
+                        <nav class="navbar p-0">
+                            <ul class="navbar-nav text-center w-100">
+                                <li class="nav-item"><a class="nav-link text-white py-2" href="#">Homepage</a></li>
+                                <li class="nav-item"><a class="nav-link text-white py-2" href="#">About Us</a></li>
+                                <li class="nav-item"><a class="nav-link text-white py-2" href="#">Our Lists</a></li>
+                                <li class="nav-item"><a class="nav-link text-white py-2" href="#">FAQ</a></li>
+                                <li class="nav-item"><a class="nav-link text-white py-2" href="#">Contact Us</a></li>
+                            </ul>
+                        </nav>
+                    </div>
                 </div>
             </div>
         </div>
@@ -142,7 +162,7 @@
                         <img src="images/download_guide_logo.png" alt="Send" class="btn-icon">
                     </button>
                     <p class="privacy-text text-center mt-3">
-                        Your privacy is important to us.<br>We 'll never share your information.
+                        Your privacy is im portant to us.<br>We 'll never share your information.
                     </p>
                 </div>
             </div>
@@ -150,11 +170,138 @@
     </section>
 
     <section class="about">
-        <div class="container">
-            <h2>About</h2>
+        <div class="container mt-4">
+            <div class="d-flex justify-content-between align-items-center pt-2">
+                <h1>About</h1>
+                <div class="d-flex align-items-center gap-3">
+                    <img src="images/logo_p.png" alt="Prospect Shop" class="about-logo img-fluid">
+                    <h3 class="d-none d-sm-block mb-0">The Prospect Shop</h3>
+                </div>
+            </div>
+            <div class="row g-4 pt-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="feature-card text-center text-white">
+                        <img src="images/about_1.png" alt="" class="mb-3">
+                        <h4 class="text-uppercase fw-bold fs-6 mb-2">ONLINE LEAD GENERATION BASICS</h4>
+                        <p class="small mx-auto">Online lead generation is at the core of marketing communication.
+                            It involves online tactics employed to direct potentially interested customers towards your
+                            brand offering...</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="feature-card text-center text-white">
+                        <img src="images/about_2.png" alt="" class="mb-3">
+                        <h4 class="text-uppercase fw-bold fs-6 mb-2">IMPORTANCE OF ONLINE LEAD GENERATIONS</h4>
+                        <p class="small mx-auto">Firms attain a higher proportion of leads online; they achieved far
+                            better
+                            returns from their investment, largely due to decreasing cost-per-lead...</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="feature-card text-center text-white">
+                        <img src=images/about_3.png alt="" class="mb-3">
+                        <h4 class="text-uppercase fw-bold fs-6 mb-2">ONLINE LEAD GENERATION TECHNIQUES</h4>
+                        <p class="small mx-auto">Understand the variety of techniques to acquire customer information,
+                            and being
+                            aware of both ethical and non-ethical practices...</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="feature-card text-center text-white">
+                        <img src="images/about_4.png" alt="" class="mb-3">
+                        <h4 class="text-uppercase fw-bold fs-6 mb-2">HOW DOES PROSPECT SHOP GENERATE LEADS?</h4>
+                        <p class="small mx-auto">The Prospect Shop uses a network of competition sites, to offer a
+                            tailored and
+                            results-driven solution...</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="feature-card text-center text-white">
+                        <img src="images/about_5.png" alt="" class="mb-3">
+                        <h4 class="text-uppercase fw-bold fs-6 mb-2">ACQUIRE VIA COMPETITION LEADS</h4>
+                        <p class="small mx-auto">Using competition sites input a lead generating questionnaire to obtain
+                            customer information...</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="feature-card text-center text-white">
+                        <img src="images/about_6.png" alt="" class="mb-3">
+                        <h4 class="text-uppercase fw-bold fs-6 mb-2">ACQUIRE VIA EMAIL LEADS</h4>
+                        <p class="small mx-auto">Send out targeted and personalised emails with a call-to-action link...
+                        </p>
+                    </div>
+                </div>
+            </div>
         </div>
-
     </section>
+
+    <section class="client">
+        <div class="container mt-4">
+            <div class="d-flex justify-content-between align-items-center pt-2">
+                <h1>Clients Say</h1>
+                <div class="d-flex align-items-center gap-3">
+                    <img src="images/logo_p_alt.png" alt="Prospect Shop" class="img-fluid d-block d-sm-none">
+                    <img src="images/logo_alt.png" alt="Prospect Shop" class="img-fluid d-none d-sm-block">
+                </div>
+            </div>
+
+            <div class="row g-4 pt-4">
+                <div class="col-12 col-lg-4">
+                    <div class="client-card text-center text-white">
+                        <img src="images/cliient_image_1.png" alt="" class="mb-3">
+                        <h4 class="client-name text-uppercase fw-bold fs-5 mb-2">CARLON LEONG</h4>
+                        <h5 class="client-tag fw-bold fs-6 mb-2">Bruce Leong</h5>
+                        <h6 class="client-tag fs-6 mb-2">Managing Partner</h6>
+                        <p class="small mx-auto fs-6 pb-4">“The Prospect Shop, by harnessing its first class knowledge
+                            of all
+                            things data, provides us with contact solutions that enable the efficient delivery of client
+                            messages to their targeted markets.”</p>
+                        <img src="images/cliient_logo_1.png" alt="" class="mb-3">
+                    </div>
+                </div>
+                <div class="col-12 col-lg-4">
+                    <div class="client-card text-center text-white">
+                        <img src="images/cliient_image_2.png" alt="" class="mb-3">
+                        <h4 class="client-name text-uppercase fw-bold fs-5 mb-2">GRIFFITH UNIVERSITY</h4>
+                        <h5 class="client-tag fw-bold fs-6 mb-2">Dr Ken Butcher</h5>
+                        <h6 class="client-tag fs-6 mb-2">Griffith University</h6>
+                        <p class="small mx-auto fs-6 pb-4">“I have been impressed with the professionalism of The
+                            Prospect Shop
+                            and how advice about available databases is expertly matched to my needs...”</p>
+                        <img src="images/cliient_logo_2.png" alt="" class="mb-3">
+                    </div>
+                </div>
+                <div class="col-12 col-lg-4">
+                    <div class="client-card text-center text-white">
+                        <img src="images/cliient_image_3.png" alt="" class="mb-3">
+                        <h4 class="client-name text-uppercase fw-bold fs-5 mb-2">SAMSUNG COMMUNICATIONS</h4>
+                        <h5 class="client-tag fw-bold fs-6 mb-2">Tom Di Conza</h5>
+                        <h6 class="client-tag fs-6 mb-2">Sales/Marketing Manager LSP</h6>
+                        <p class="small mx-auto fs-6 pb-4">“The Prospect Shop are true relationship based marketers,
+                            always enthusiastically looking for new innovative ways to add value to our business”</p>
+                        <img src="images/cliient_logo_3.png" alt="" class="mb-3">
+                    </div>
+                </div>
+            </div>
+
+            <div class="d-flex justify-content-evenly">
+                <img src="images/grey_logo_1.png" alt="" class="img-fluid client-grey">
+                <img src="images/grey_logo_2.png" alt="" class="img-fluid client-grey" >
+                <img src="images/grey_logo_3.png" alt="" class="img-fluid client-grey">
+                <img src="images/grey_logo_4.png" alt="" class="img-fluid client-grey">
+                <img src="images/container_bg_alt.png" alt="" class="client-grey">
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer d-flex align-items-center">
+        <div class="container">
+            <p class="text-white mb-0">
+                © Copyright 2007 - 2011 | The Prospect Shop Pty Ltd | ABN 17 099 003 291 | Phone: (02) 9281 0299 |
+                Contact Us
+            </p>
+        </div>
+    </footer>
 </body>
 
 </html>

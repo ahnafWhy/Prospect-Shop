@@ -27,7 +27,7 @@ body {
 .navbar-nav .nav-link {
     color: white;
     font-weight: 400;
-    padding-left: 2rem !important;
+    padding-left: 1rem !important;
     padding-right: 0rem !important;
 }
 
@@ -101,7 +101,7 @@ body {
 }
 
 .download-btn:hover {
-    background-color: #000000;
+    background-color: #082c04;
 }
 
 .btn-text {
@@ -132,7 +132,102 @@ body {
     text-align: left;
 }
 
+.about {
+    background-image: url("images/container_bg.png");
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: 120% 120%;
+    height: 700px;
+    overflow: hidden;
+}
+
+.about-logo {
+    width: auto;
+    height: 55px;
+}
+
+.about h1,
+h3 {
+    color: white;
+}
+
+.feature-card img {
+    width: 50px;
+    height: 50px;
+}
+
+.small {
+    max-width: 275px;
+}
+
+.client h1 {
+    color: rgb(111, 164, 27);
+}
+
+.client p {
+    color: black;
+}
+
+.feature-card img {
+    width: 50px;
+    height: 50px;
+}
+
+.client-name {
+    color: rgb(111, 164, 27);
+}
+
+.client-tag {
+    color: rgb(97, 95, 95);
+}
+
+.client-grey {
+    
+    height: 100px;
+}
+
+.footer {
+    background-image: url("images/footer.png");
+    background-repeat: repeat-x;
+    background-position: top left;
+    background-size: auto 100%;
+    min-height: 100px;
+}
+
+.hamburger {
+    cursor: pointer;
+    display: inline-block;
+}
+
+.hamburger span:last-child {
+    margin-bottom: 0;
+}
+
 @media (max-width: 991px) {
+
+    .header .row {
+        position: relative;
+    }
+
+    .mobile-dropdown {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 15px;
+        right: 15px;
+        z-index: 1;
+        background-color: #46772ae7;
+        padding: 15px;
+        border-radius: 20px;
+    }
+
+    #nav-toggle:checked~.mobile-dropdown {
+        display: block;
+    }
+
+    .mobile-dropdown .navbar-nav .nav-link:hover {
+        background-color: #aac222;
+    }
 
     .hero {
         background-position: 22% top;
@@ -156,6 +251,16 @@ body {
         font-size: 15px;
         text-align: center;
     }
+
+    .about {
+        height: 900px;
+    }
+}
+
+@media (max-width: 767px) {
+    .about {
+        height: 1500px;
+    }
 }
 
 @media (max-width: 576px) {
@@ -173,7 +278,6 @@ body {
 
     .form-header img {
         max-width: 35px;
-        /* Scales icon down on narrow mobile views */
     }
 
     .form-header .d-flex {
