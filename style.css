@@ -94,11 +94,15 @@ body {
     color: white;
 }
 
+.form-control {
+    border-radius: 0;
+}
+
 .download-btn {
     background-color: #3e3e3e;
     padding: 25px 20px;
     cursor: pointer;
-    transition: background-color 0.2s ease-in-out;
+    transition: 0.2s ease-in-out;
 }
 
 .download-btn:hover {
@@ -138,7 +142,7 @@ body {
     background-repeat: no-repeat;
     background-position: top center;
     background-size: 120% 120%;
-    height: 550px;
+    min-height: 650px;
     overflow: hidden;
 }
 
@@ -147,31 +151,48 @@ body {
     height: 55px;
 }
 
+.about-header {
+    font-size: 30px;
+}
+
 .about h1,
 h3 {
     color: white;
 }
 
-.feature-card img {
-    width: 50px;
-    height: 50px;
+.feature-icon-box {
+    height: auto;
+    width: 100%;
 }
 
-.small {
-    max-width: 275px;
+.feature-card img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
 }
+
+.small-h {
+    width: 250px;
+    max-width: 100%;
+}
+
+.small-p {
+    width: 250px;
+    max-width: 100%;
+}
+
 
 .client h1 {
     color: rgb(111, 164, 27);
 }
 
-.client p {
-    color: black;
+.client-logo {
+    width: auto;
+    height: 40px;
 }
 
-.feature-card img {
-    width: 50px;
-    height: 50px;
+.client p {
+    color: black;
 }
 
 .client-name {
@@ -188,29 +209,11 @@ h3 {
     object-fit: contain;
 }
 
-.guide-banner-img {
-    width: 100%;
-    max-width: 320px;
-    height: auto;
-    display: block;
-}
-
-.download-banner-container {
-    width: 340px;
-    display: inline-block;
-}
-
-.guide-banner-img {
-    width: 100%;
-    height: auto;
-    display: block;
-}
-
 .download-banner-content {
     position: absolute;
-    bottom: 12%;
-    left: 10%;
-    right: 10%;
+    bottom: 20%;
+    left: 25%;
+    right: 25%;
     z-index: 2;
 }
 
@@ -300,18 +303,12 @@ h3 {
         width: 65px;
     }
 
-    .guide-banner-img {
-        width: 100%;
-    }
-
-    .download-banner-container {
-        width: 100%;
-        max-width: 320px;
-        margin: 0 auto;
-    }
-
-    .banner-text {
-        font-size: 20px;
+    .download-banner-content {
+        position: absolute;
+        bottom: 15%;
+        left: 14%;
+        right: 17%;
+        z-index: 2;
     }
 
     .banner-arrow-icon {
@@ -322,13 +319,7 @@ h3 {
 
 @media (max-width: 767px) {
     .about {
-        height: 1400px;
-    }
-
-    .download-banner-content {
-        bottom: 15%;
-        left: 20%;
-        right: 20%;
+        min-height: 1500px;
     }
 }
 
@@ -356,10 +347,6 @@ h3 {
     .form-header h3 {
         font-size: 23px;
         white-space: normal;
-    }
-
-    .guide-banner-img {
-        width: 120%;
     }
 
     .download-banner-content {
