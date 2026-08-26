@@ -33,7 +33,7 @@ body {
     background-repeat: no-repeat;
     background-position: left center;
     background-size: cover;
-    min-height: 520px;
+    min-height: 950px;
     position: relative;
 }
 
@@ -44,9 +44,28 @@ body {
 .download-form {
     background: url("images/container_bg.png") no-repeat;
     background-size: 100% 100%;
+
     min-height: 1000px;
     min-width: 225px;
     padding: 40px 20px;
+
+}
+
+/* form-section: on mobile this is just a normal block, so it
+   naturally sits below the hero in the document flow (matches
+   the mobile mockup). On desktop we pull it up with a negative
+   margin so it overlaps the hero banner, recreating the
+   side-by-side design without nesting it inside .hero. */
+.form-section {
+    position: relative;
+    z-index: 2;
+}
+
+@media (min-width: 992px) {
+    .form-section {
+        margin-top: -950px;
+        /* matches .hero's min-height at this breakpoint */
+    }
 }
 
 .form-container {
@@ -264,20 +283,8 @@ body {
         min-height: 480px;
     }
 
-    .mobile-form {
-        width: 100%;
-        min-height: 900px;
-        min-width: 225px;
-        overflow: hidden;
-        background-image: url("images/container_bg.png");
-        background-repeat: no-repeat;
-        background-position: top center;
-        background-size: 120% 100%;
-        padding: 40px;
-    }
-
     .hero-bottom {
-        font-size: 15px;
+        font-size: 9px;
         text-align: center;
     }
 
@@ -356,3 +363,4 @@ body {
     }
 
 }
+
