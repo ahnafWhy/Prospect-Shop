@@ -19,6 +19,7 @@ body {
 
 .phone-div {
     display: flex;
+    justify-content: center;
 }
 
 .phone-no {
@@ -85,7 +86,7 @@ body {
     position: relative;
 }
 
-.hero-container {
+.hero .container {
     display: flex;
     flex-direction: column;
     flex-grow: 1;
@@ -104,6 +105,7 @@ body {
     font-size: 15px;
     margin-top: auto;
     margin-bottom: 10px;
+    text-align: left;
 }
 
 /* Form Section */
@@ -221,6 +223,10 @@ body {
     overflow: hidden;
 }
 
+.about .container {
+    margin-top: 20px;
+}
+
 .about-content {
     display: flex;
     justify-content: space-between;
@@ -258,6 +264,7 @@ body {
     flex-direction: column;
     align-items: center;
     margin-top: 5px;
+    margin-bottom: 10px;
     text-align: left;
     color: white;
 }
@@ -266,6 +273,8 @@ body {
     width: 45px;
     height: 45px;
     object-fit: contain;
+    margin-bottom: 15px;
+    align-self: center;
 }
 
 .small-h {
@@ -283,7 +292,18 @@ body {
     margin-top: 5px;
 }
 
+@media (min-width: 992px) {
+    .feature-card {
+        align-items: flex-start;
+    }
+}
+
 /* Client Section */
+
+
+.client .container {
+    margin-top: 20px;
+}
 
 .client-content {
     display: flex;
@@ -314,6 +334,7 @@ body {
     max-width: 250px;
     margin: 0 auto;
     font-size: 16px;
+    min-height: 150px;
 }
 
 .client-name {
@@ -341,6 +362,7 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    margin-bottom: 25px;
 }
 
 .grey-logo {
@@ -352,6 +374,8 @@ body {
 .download-guide-content {
     justify-content: end;
     position: relative;
+    margin: 0 -10px;
+    /* display: none; */
 }
 
 .download-banner-content {
@@ -368,7 +392,7 @@ body {
 .banner-text {
     font-size: 20px;
     font-weight: bold;
-    color:white;
+    color: white;
     text-align: left;
     line-height: 1.1;
     letter-spacing: 1px;
@@ -380,11 +404,11 @@ body {
     object-fit: contain;
 }
 
-.download-guide-content-mobile {
-    display: flex;
-    justify-content: center;
-    position: relative;
-    overflow: hidden;
+@media screen and (min-width: 768px) {
+    .download-guide-content {
+        display: flex;
+        margin: unset;
+    }
 }
 
 /* Footer Section */
@@ -396,6 +420,13 @@ body {
     background-size: auto 100%;
     min-height: 100px;
     display: flex;
+    text-align: center;
+}
+
+@media screen and (min-width: 992px) {
+    .footer {
+        text-align: left;
+    }
 }
 
 /* Hamburger Section */
@@ -407,6 +438,12 @@ body {
 
 .mobile-dropdown {
     display: none;
+}
+
+@media screen and (min-width: 992px) {
+    .mobile-dropdown {
+        display: block;
+    }
 }
 
 /* Media Queries */
@@ -446,6 +483,7 @@ body {
     .phone-div {
         padding-bottom: 10px;
         border-bottom: 3px solid gray;
+        justify-content: end;
     }
 
     .phone-no {
